@@ -1,0 +1,735 @@
+SNo,Name_Address,Type_of_Industry,State,Water_Consumption_m3_day,Wastewater_Generation_m3_day,Drain_or_Subtributary,River
+211,"M/S Century Pulp & Paper,Ghanshyamdham, lalkua-262402 Distt-Nainital",Pulp & Paper,Haldwani,50012,37120,Paha Nallah/Gola River,Ramganga
+171,"M/s. Panki Tharmal Power Station, Kanpur",Others (Electricity),Kanpur,14303,16218,Pandu river,Ganga
+251,ITC Limited Paper Boards & Speciality Paper Division Tribeni Unit Chandrahati PO Hooghly 712504,Pulp & Paper,West Bengal,12990,15140,Panchayet Drain,Ganga
+12,"M/s IFFCO,Phulpur, Allahabad",Chemical (Fertilizer),Allahabad,33000,14200,Tisaura drain,Ganga
+189,M/S K.R. Pulp $ Paper Ltd(Unit-ll) Jalabad Road Shajhanpur,Pulp & Paper,Bareilly,16560,13000,"Garraha River,Garraha River, Bakhsi Nala",Ramganga
+170,"M/s Rosa Power Supply Company Ltd., Roza,Shajhanpur",Others (Electricity),Bareilly,49032,11760,Garrha River/Local Drain,Ganga
+22,Haldia Petrochemicals Ltd. PO Durgachak Medinipur 713203,Chemical (Petrochemica l),West Bengal,32731.2,11470,Gran Belt Canal (GBC),Ganga
+18,"Indian oil corporation, Haldia refinary,Haldia oil refinary PO, Hadia Dist,Purba mednapur-721606",Chemical (Oil & Gas),West Bengal,16133,10005,Dankuni Canal,Ganga
+269,"M/S Bajaj Hindustan Ltd, Sugar Unit Barkhera, Pilibhit",Sugar,Bareilly,10120,10000,Dewa River/Sunda Drain,Ramganga
+259,"M/s L.H.Sugar Factory Limited,Pilibhit,Bareilly",Sugar,Bareilly,10500,10000,Dohla River/Sunda Drain,Ramganga
+40,"M/s Wave Distilleries & Brevaries Ltd.,Vill- Ahmedpura , Ramghat Road, Tehsil- Atrauli, Distt. - Aligarh.",Distillery,Aligarh,8710,8710,,Kali-East
+17,"Indian Oil Corporation Limited,Barauni",Chemical,Bihar,12000,7200,,Ganga
+236,"M/s Devpriya Products Ltd., Vill-Saini, Mawana Road,Meerut",Pulp & Paper,Merrut,7200,7000,Industrial Drain,Kali-East
+224,"Shree Shaym Pulp & Board Mills Ltd. Unit 1 , Moradabad Road ,Kashipur , (U.S. Nagar )",Pulp & Paper,Haldwani,8760,6394,,Ramganga
+201,"M/s Sidharth Paper Ltd (Unit-II) 7th Km Moradabad road, Kashipur-244713 Distt- US Nagar",Pulp & Paper,Haldwani,6250,6040,,Ramganga
+226,M/s Multiwal Pulp & Board Mill (P) Ltd.,Pulp & Paper,Haldwani,10215,6000,,Ramganga
+299,Triveni Engineering & Industries Ltd Sugar Unit Rani Nangal P.O. Aliabad Pipli Distt.-Moradabad(UP),Sugar,Moradabad,11000,5500,,Ramganga
+213,"Nainy Tissue ltd., 7 km, Muradabad Road, Kashipur",Pulp & Paper,Haldwani,6792,5433,,Ramganga
+30,"M/s Keser Enterprises (Distillery Unit), Bareilly",Distellery,Bareilly,10240,5120,,Ramganga
+169,"Barauni Thrmal Power Station Barauni,Dist.Begusarai",Other (thermal Elctricity),Bihar,4350,5051,,Ganga
+294,Rana Sugars Limited Vill-Belwara Post - Manpur The & Distt.- Moradabad- 244925(UP),Sugar,Moradabad,10000,5000,,Ramganga
+14,"IFFCO Ltd., Aonla Bareilly",Chemical (Fertilizer),Bareilly,34200,4712,Aril River,Ramganga
+217,"M/S BR Paper (P) Ltd., Vill- Lalpur, Tah- Jaspur, U S Nagar",Pulp & Paper,Haldwani,4508,4505,,Ramganga
+192,"Rama paper Mills Ltd, (Unit-1, 2 & 3) Kiratpur, Bijnor",Pulp & paper,Bijnor,5000,4300,Malan river,Ganga
+38,"Jubilant Life Sciences Limited (Distillery Unit) Bhartiagram, Gajraula District- JP Nagar, U.P. - 244223",Distillary,Bijnour,5344,4215,,Ganga
+229,"M/s Anand Triplex Board Ltd., Vill.- Saini,Mawana Road, Meerut",Pulp & Paper,Merrut,4500,4000,Natural Drain,Kali-East
+203,"M/s Siddheshwari Paper Udyog Ltd 7th Km Moradabad road, Kashipur-244713 Distt-US Nagar",Pulp & Paper,Haldwani,4500,4000,,Ramganga
+200,"M/s Sidharth Paper Ltd 7th Km Moradabad road, Kashipur-244713 Distt- US Nagar",Pulp & Paper,Haldwani,4200,3800,,Ramganga
+206,"Cheena Papers Limited, 9th Km. stone, Bazpur, Kashipur, Distt-US Nagar",Pulp & Paper,Haldwani,5345,3741.5,,Ramganga
+7,"M/s Daurala Sugar Works, Chemical Unit, Daurala, Meerut",Chemical,Merrut,3625,3600,Drain,Kali -East
+188,"M/s K.R.Pulp & Papers Ltd. (Unit -1), Jalalabad Road,Shajhanpur",Pulp & Paper,Bareilly,4250,3510,Garrha/Bakhsi Nala,Ramganga
+215,"Wishwanaya Paper & Boards LTd., 1084, Chamunda Vihar, Ramnagar Road, Kashipur",Pulp & Paper,Haldwani,4658,3506.5,,Ramganga
+16,"M/s Duncan Fertilizers, Panki , Kanpur",Chemical (Fertilizer),Kanpur,7590,3460,UPSIDC Drain,Ganga
+155,"M/s N.T.P.C. Limited ,kahalgoon , Super Kahalgaon , STP,Dist- Bhagalpur",Other (Power,Bihar,70348,3407,,Ganga
+232,"M/s Devpriya Fibers Pvt Ltd., Vill.- Panchali, Baghpat Road,Meerut",Pulp & Paper,Merrut,3500,3300,Kharoli Drain,Kali-East
+266,"M/S The Kisan Sahkari Chini Mills Ltd., Tilhar, Shajhanpur",Sugar,Bareilly,6250,3200,Garraha River/Bakhsi Nala,Ramganga
+263,"M/s The Kisan Sehkari Chini Mills,Powayan,Shajhanpur, Bareilly",Sugar,Bareilly,4200,3200,Gomti River/Nala,Ramganga
+235,"M/s Devpriya Industries, Vill-Saini, Mawana Road,Meerut",Pulp & Paper,Merrut,6000,3200,River/Tributary,Kali-East
+204,"M/s Uday Paper Mills Ltd., Vill. Vikrampur, Bazpur, Distt-US Nagar",Pulp & Paper,Haldwani,3808,3005,,Ramganga
+220,"Sahota Papers Limited, 9/398, opp. KPC School Moradabad Road, Kashipur, U S Nagar",Pulp & Paper,Haldwani,3502,3002,,Ramganga
+218,"Katyayini Paper Mills (P) Ltd., Near Sodhi Farm, Vill. Kuddiyamala, jaipur Road,",Pulp & Paper,Haldwani,45001,3000,,Ramganga
+231,"M/s Devpriya Products Ltd., Vill.-Saini, Mawana Road, Meerut",Pulp & Paper,Merrut,6000,3000,,Kali-East
+219,"Fibra Marx Paper Ltd., Vill- Haldua Sahahu, U S Nagar",Pulp & Paper,Haldwani,4015,2811,,Ramganga
+293,"M/s Mawana Sugar Works, Mawana, Meerut.",Sugar,Merrut,14655,2800,,Kali-East
+746,"M/S Unnao Distillery And Breverege Ltd. Sekhpur, Unnao",Tannery,Unnao,4000,2800,City jail drain,Ganga
+237,"M/s Sangal Papers Ltd., Vill-Bhainsa, Meerut-Mawana Road,Meerut",Pulp & Paper,Merrut,3000,2790,Ikla Nalato Chhoiya nala,Kali-East
+194,"M/s Aroma Craft & Tissues Private Limited, 5th.Km Manglore Jhabrera Road,Village –Noopur-Budpur Dist.Haridwar",Pulp & Paper,Dehradun,3875,2712.5,,Ganga
+207,"Vishvakarma Paper & Board Limited, 4.5 Km. Ramnagar Road, Kashipur-244713, Distt-US Nagar",Pulp & Paper,Haldwani,3774,2712,,Ramganga
+212,"Nainy paper ltd., 7 km, Muradabad Road, Kashipur",Pulp & Paper,Haldwani,3272,2527,,Ramganga
+260,"M/s The Kisan Co-operative Sugar Factory, Mojhola,Pilibhit, Bareilly",Sugar,Bareilly,6500,2500,River/Drain,Ramganga
+316,"M/S DSCL Loni, Hardoi",Sugar,Unnao,10000,2500,Garra river,Ganga
+306,"M/S DSCL Hariyawan, Hardoi",Sugar,Unnao,10000,2500,Sai river,Ganga
+256,"M/s Kisan Sehkari Chini Mills, Semikhera BareillyLtd. Faridpur,Bareilly",Sugar,Bareilly,6250,2500,Behul River/Local Drain,Ramganga
+262,"M/s Beasalpur Kisan Sehkari Chini Mills,Beasalpur, Bareilly",Sugar,Bareilly,6610,2500,Mala River /Bhogapur Mala,Ramganga
+54,"Radico Khaitan Ltd Bareilly road,Rampur- 244901(UP)",Distillery,Moradabad,4800,2400,,Ramganga
+66,"Aditya Birla Nuvo Ltd. [Jayashree Textiles]; 5, Panchugopal Bhaduri Sarani Rishra, District - Hooghly Pin-712249","Dying, Textile & Bleach",West Bengal,2599,2400,Municipal Drain,Ganga
+214,"M/S Banwari Paper Mills Ltd. 4th KM stone, Ramnagar Road, Kashipur",Pulp & Paper,Haldwani,3134,2346,,Ramganga
+146,"M/s Diesel Locomotive Works,Manduadih, Varanasi",Othe (Diesel Locomotive),Varanasi,21000,2100,Assi river,Ganga
+199,"M/s Modi Nagar Paper Mills, Modi Nagar, Ghaziabad",Pulp & Paper,Ghaziabad,2400,2050,Kadrabad Drain,Ganga
+238,"M/s Anand Duplex Ltd, Vill-Saini, Meerut-Mawana Road,Meerut",Pulp & Paper,Merrut,2425,2025,River/Tributary,Kali-East
+49,"M/s India Glycols Ltd, A-1, Industrial area bazpur road, Kashipur-244713 Distt- US Nagar",Distillery,Haldwani,5368.9,2000,,Ramganga
+233,"M/s Anand Tissues Ltd., Vill.- Fitkari,Meerut Mawana Road, Meerut",Pulp & Paper,Merrut,2500,2000,Chhoya Drain,Kali-East
+243,"Shakumbri Straw Product Ltd. Unit lll Village-Devri, Tehsil-Bilario,Moradabad",Pulp & Paper,Moradabad,2000,2000,Aril River,Ramganga
+287,M/S Kishan Sahkari Chini Mills Ltd.,Sugar,Haldwani,3636,1916,,Ramganga
+70,"M/s Shri Lakshmi Cotsyn Ltd.,UPSIDC,Malwan,Fatehpur","Dying, Textile & Bleach",Allahabad,2300,1910,Drain,Ganga
+288,"M/S Kishan Sahkari Chini Mills Ltd., Nadehi, U S Nagar",Sugar,Haldwani,5508,1891,,Ramganga
+209,"Prolific papers (P) Ltd. 5th Km stone, Aliganj Road, Kashipur-244713, US Nagar.",pulp & Paper,Haldwani,2010,1800,,Ramganga
+234,"M/s Devpriya papers Pvt Ltd., Vill-Saini, Mawana Road,Meerut",Pulp & Paper,Merrut,3000,1800,River/Tributary,Kali-East
+230,"M/s New Bonanza India Ltd., Nagla Shekhu Road,Vill.-Saini,Meerut-Mawana Road, Meerut",Pulp & Paper,Merrut,2500,1800,Natural Drain,Kali-East
+318,"M/s Ghatmpur Sugar Co., Ghatampur , Kanpur",Sugar,Kanpur,1500,1800,Drain,Ganga
+208,"M/s P N Pulp & Paper Industries Village - Bhanga, Sitarganj road, Kiccha, Tehsil- Kiccha , Distt-US Nagar",Pulp & Paper,Haldwani,2740,1710,,Ramganga
+67,"M/s Reliance Industries Ltd.Unit-1, UPSIDC, Naini,Allahabad","Dying, Textile & Bleach",Allahabad,2000,1700,Drain,Ganga
+302,"M/s Triveni engineering Industries Ltd, Khatauli, Mujaffarnagar",Sugar,Muzaffarnagar,3000,1650,Drain,Kali-East
+317,"M/S DSCL Rupapur, Hardoi",Sugar,Unnao,6500,1625,Garra river,Ganga
+8,"M/s Daurala Organics (A unit of D.C.M. Sri Ram Ind. Ltd.), Daurala, Meerut",Chemical,Merrut,2400,1600,Drain,Kali -East
+225,"Shree Shaym Pulp & Board Mills Ltd. Unit 2 , Moradabad Road ,Kashipur , (U.S. Nagar )",Pulp & Paper,Haldwani,2000,1599.8,,Ramganga
+202,"Shree Shayam Pulp & Board Mills Ltd. Unit-II, Moradabad Road, Kashipur (US Nagar)",Pulp & Paper,Haldwani,2000,1599.8,,Ramganga
+221,"Goraya Straw Board Mills (P) Ltd., Bazpur Road, Kashipur, U S Nagar",Pulp & Paper,Haldwani,1600,1510,,Ramganga
+273,"Wave Industries Pvt. Ltd, Vill-Malaysia Po-Mandi Dhanaura, Distt-J.P.Nagar",Sugar,Bijnor,6500,1500,"Soat river/Drain, Irrigation purpose",Ganga
+205,"M/s Multiwal Duplex (P) Ltd, Vill Gangapur gosain, Kashipur-244713 Distt- US Nagar",Pulp & Paper,Haldwani,2554,1500,,Ramganga
+187,"M/s Rama Shyama Papers Ltd. Faridpur,Bareilly",Pulp & Paper,Bareilly,2000,1500,Nakatiya River/Nakatiya Nala,Ramganga
+305,"M/S Baughauli Sugar & Distillery Pvt. Ltd. Bikapur Baghauli, Hardoi",Sugar,Unnao,3500,1500,Sai river/ Bannapur drain,Ganga
+289,"Kashipur Sugar Mills LTd., Kashipur",Sugar,Haldwani,2000,1500,,Ramganga
+51,"M/s Daurala Sugar Works, Distillery Unit, Daurala, Meerut",Distillery,Merrut,13000,1500,Drain,Kali-East
+31,"M/s Majhola Distillery & Chemical Works,Majhola,Pilibhit Bareilly",Distellery,Bareilly,2896,1448,,Ramganga
+9,PMC Rubber Chemicals 103 GT Road (West) PO & PS Rishra District Hooghly,"Chemical (Antioxidants, Laundry Soap; Toilet Soap)",West Bengal,2599,1440,Bag Khal River,Ganga
+277,Dhampur Sugar Mills Ltd.Dhampur Distt. Bijnor (U.P.),Sugar,Bijnour,4860,1400,Ikra Nala /Irrigation,Ganga
+2,"Jubilant Life Sciences Limited (Chemical Unit I) Bhartiagram, Gajraula District- JP Nagar",Chemical,Bijnour,3599,1365,,Ganga
+210,"Devrishi paper Pvt. Ltd. , Jaspur Road, Jagatpur Patti, Jaspur Distt-US Nagar",Pulp & Paper,Haldwani,1600,1360,,Ramganga
+286,"The Bazpur Coop. Sugar Factory Ltd., US Nagar, Uttarakhand",Sugar,Haldwani,1950,1350,,Ramganga
+3,"Jubilant Life Sciences Limited (Chemical Unit II) Bhartiagram, Gajraula, District- JP Nagar",Chemical,Bijnour,4388,1310,,Ganga
+68,"M/s Reliance Industries Ltd Unit- 2,UPSIDC,Naini,Allahabad","Dying, Textile & Bleach",Allahabad,1400,1300,Drain,Ganga
+312,"M/s The Kisan Sahkari Chini Mills Ltd, Jahagirabad, anoopshahr, Distt. Bulanadshahar",Sugar,Bhulandshahar,4500,1250,,Ganga
+253,"Chandpur Enterprises Limited (Paper Division), Noorpur Road, Chandpur (Bijnor) U.P.",Pulp Paper,Bijnor,1500,1250,Barsati Nala/Soat river,Ganga
+252,"Supreme Paper Mills Ltd. Vill : Rainanagar, PO Chakdah Dist - Nadia",Pulp & Paper,West Bengal,1760,1232,Bhagirathi Canal,Ganga
+320,"M/s Daurala Sugar Works,Sugar Unit, Daurala, Meerut","Sugar,",Merrut,4243,1200,Natural drain,Kali-East
+223,M/s P.N. Paper Mills PVt. Ltd.,Pulp & Paper,Haldwani,1820,1200,,Ramganga
+37,"Dhampur Sugar Mills Ltd.( Unit distillary), Dhampur Distt. Bijnor (U.P.)",Distillary,Bijnour,2390,1200,,Ganga
+314,"M/s Wave Industries Ltd., (Sugar Unit). Panni Nagar, Bulandshahr.",Sugar,Bhulandshahar,1500,1200,Local Drain,Kali-East
+128,"M/s Mother Dairy Fruit & Vegetable PVT. LTD., 18 K.M. Stone, Pilkhua, Ghaziabad","Food, Dairy & Beverage (Dairy)",Ghaziabad,1470,1160,Hawal Drain,Kali-East
+198,"M/s Nav Bharat Duplex P Ltd., Badnoli, Modi Nagar, Ghaziabad.",Pulp & Paper,Ghaziabad,2500,1050,Chhuiya Nala,Kali-East
+47,"M/s Simbhaoli Sugar Mills Ltd (Distillery Unit), Simbhaoli, Ghaziabad.",Distillery,Ghaziabad,2656,1036,Kadrabad Drain,Kali-East
+261,"M/s The Kisan Sehkari Chini Mills,Puranpur, Bareilly",Sugar,Bareilly,6750,1025,Dohla River/Majhola Drain,Ramganga
+39,M/s Kisan Sahkari Chini Mills Ltd (Disterllery Unit) Farrukhabad,Distillary,Kanpur,6338,1000,Drain,Ganga
+150,Dankuni Coal Complex Coal India Ltd. Dankuni,"Other (Coal fines, Coal",West Bengal,1750,1000,Dankuni Canal,Ganga
+265,M/S Bajaj Hindustan Ltd. Maqsoodapur Shajhanpur,Sugar,Bareilly,10000,1000,Khannunt River,Ramganga
+267,"M/S Dalmia Chini Mills Unit, Negohi, Shajhanpur",Sugar,Bareilly,10000,1000,Garraha River/Kaiguha Nala,Ramganga
+271,"Kisan Sahkari Chini Mills Ltd, Hasanpur, J.P.Nagar",Sugar,Bijnor,6250,1000,,Ganga
+272,"Bajaj Hindusthan Ltd, Bilai, Bijnor",Sugar,Bijnor,4000,1000,Road side drain/Baan river irrigation & Horticulture,Ganga
+313,"M/s Anamika Sugar Mills pvt. Ltd., Agauta, Aurangabad, Distt. Bulandshahr",Sugar,Bhulandshahar,1200,1000,,Kali-East
+315,"M/s Triveni Engineering & Industries Ltd. (Sugar Unit) Vill. Sabitgarh, Khurja, Distt: Bulandshahr",Sugar,Bhulandshahar,1500,1000,,Kali-East
+303,"M/s Tikaula Sugar Mills Ltd., Tikaula, Mujaffarnagar",Sugar,Muzaffarnagar,1500,1000,Drain,Kali-East
+304,"M/s The Ganga Kishan Sahkari Chini Mills, Morna, Mujaffarnagar",Sugar,Muzaffarnagar,1500,1000,,Ganga
+301,"Dewans Sugars Ltd. Agwanpur Kanth Road,Moradabad",Sugar,Moradabad,6250,1000,,Ramganga
+292,"M/s Nanlamal Sugar Complex,Nanglamal,Meerut",Sugar,Merrut,2500,1000,Natural Drain,Kali-East
+281,"M/s Simbhaoli Sugar Mills Ltd.(Sugar Division), Simbhaoli, Ghaziabad",Sugar,Ghaziabad,6000,1000,Syna Escape/Phuldera Drain,Kali-East
+295,Shre Ajudhia Sugar Mills Raja Ka Sahaspur Distt.-Moradabad (UP),Sugar,Moradabad,2000,1000,,Ramganga
+175,"M/s Triveni Structures Ltd,Naini,allahabad",Others (Galvanized,Allahabad,1200,1000,UPSIDC drain,Ganga
+197,"M/s Ved Cellulose Ltd., 16 Km. Stone, Hapur Road, Vill-Lakhan, PO-Galand, District-Ghaziabad.",Pulp & Paper,Ghaziabad,1500,1000,Kadrabad Drain,Kali-East
+57,"I FB Agro Industries Ltd. Village - Durgapur, PO Noorpur, Via - Sarisha Ashram",Distillery,West Bengal,2357,935,Hoongly,Ganga
+250,"Emami paper Mills Ltd. Gulmohor Unit, R.N. Tagore Road PO Alambazar, Kolkata 700035",Pulp & Paper,West Bengal,1120,900,Hooghly,Ganga
+167,"M/S Indagro Foods Ltd. UPSIDC, Site-2 Ind. Area, Unnao",Other (Slaughter House),Unnao,921,850,Loni Drain,Ganga
+240,"M/s Chamunda Papert Pvt. Ltd., Dheerkhera, Industrial Area, Meerut",Pulp & Paper,Merrut,1000,850,Chhoiya Drain,Kali-East
+245,"M/s Genus Paper Product Ltd.,Kanth road,Village:Aghwanpur,District- Moradabad(UP)",Pulp & Paper,Moradabad,1200,840,Recirculation/ Nil- Zero Discharge,Ramganga
+58,"M/S United Brewaries Limited, Kalyani Unit Plot No - 18, Block - D, Vittal Mallya",Distillery,West Bengal,975,810,Municipal Drain,Ganga
+249,"M/s Ganga Pulp & Paper (P)Ltd,A-6, Industrial Area, Ramnagar, Chandauli",Pulp & Paper,Varanasi,3200,800,Ghuraha Nallah,Ganga
+309,"M/s Neoli Sugar Factory Ltd, Neoli, Kanshiramnagar",Sugar,Aligarh,1250,800,Neoli Drain/Neoli Form For Irrigation,Kali-East
+122,"M/s Alps Industries Ltd., Vill.-Aminagar, Bhoorbaral, Partapur,","Dying, Textile & Bleach",Merrut,1000,800,Kadrabad Drain,Kali -East
+241,Shri Ramchander Straw Products Ltd Village-Vijaypur TehsilBilari Distt.- Moradabad,Pulp & Paper,Moradabad,900,800,Aril Nala,Ramganga
+274,"Wave Industries Pvt. Ltd. Unit-Amroha, J.P.Nagar",Sugar,Bijnor,1000,800,Drain/ Soat river,Ganga
+247,"M/s Newel Calcutta(P)Ltd,D-16, Industrial Area, Ramnagar,Chandauli",Pulp & Paper,Varanasi,3200,800,Ghuraha Nallah,Ganga
+242,"Shakumbri Straw Product Ltd. Unit l Village-Devri, Tehsil-Bilario,Moradabad",Pulp & Paper,Moradabad,800,800,Aril River,Ramganga
+153,"Hindustan Motors Ltd. PO Hindmotor, Pin - 712233",Other (heavy motor),West Bengal,680,800,Dankuni Canal,Ganga
+285,"Kiccha Sugar co. LTD., Kichha, Distt-US Nagar",Sugar,Haldwani,1066.6,770.4,drain in Canal,Ramganga
+276,"Dwarikesh Sugar Industries Ltd. Dwarikesh Puram Afzalgarh, District- Bijnor",Sugar,Bijnour,2400,750,Factory Drain /Irrigation,Ganga
+53,Dhampur Sugar Distillery Pvt. Ltd Vill. & P.O.-ASMOLI ist.-oradabad U.P.,Distillery,Moradabad,1500,750,,Ramganga
+311,"M/s Dwarikesh Sugar Industries Ltd. Faridpur,Bareilly",Sugar,Bareilly,7500,750,River /Behul River/Local Drain,Ramganga
+32,"M/S United Spirits Ltd. Unit, Roja Shajhanpur",Distellery,Bareilly,1458,729,Garrah River/ Local Drain,Ramganga
+279,"RBNS Sugar Mills Ltd., Laksar",Sugar,Dehradun,1340,722,,Ganga
+290,"M/s UP. State Sugar Corporation Ltd,Mohiuddinpur, Meerut",Sugar,Merrut,2500,700,Natural Drain,Kali-East
+139,Mother Dairy Calcutta P.O. Dankuni Coal Complex Pin - 712310,"Food, Dairy & Beverage (Dairy)",West Bengal,935,700,Dankuni Canal,Ganga
+239,"M/s Paswara Papers(P) Ltd, Mohiuddinpur,Delhi Road,Meerut",Pulp & Paper,Merrut,1700,700,Kadrabad Drain,Kali-East
+264,"M/s Rosa Sugar Works ,Roza,Shajhanpur",Sugar,Bareilly,8000,700,Garrha River/Local Drain,Ramganga
+270,"M/s The Dhampur Sugar Mills Ltd. Vill. Rajpura, Tah. Gunnur, Distt: Badaunr, Bulandshahr.",Sugar,Bhulandshahar,1610,700,Maheva river,Ganga
+742,"M/S Mirza International Ltd. Magarwara, Unnao",Tannery,Unnao,900,700,City Jail drain,Ganga
+127,"Umang Dairies Ltd. 3 Km. Hasanpur road Gajraula, J.P.Nagar","Food, Dairy & Beverage (Dairy)",Bijnour,1400,650,Bagad river,Ganga
+280,"Uttam Sugar Mills Ltd, Village-Libberheri, Tehsil- Roorkee,Dist.- Haridwar",Sugar,Dehradun,2512,635,,Ganga
+164,Giex Foods Pvt. Ltd. Ahmad Nagar Pahari Distt.Rampur (UP) 244901,Other (Slaughter house),Moradabad,800,600,,Ramganga
+193,"Coral News Prints Ltd. Gajraula, J.P.Nagar",Pulp & Paper,Bijnour,800,600,Bagad river/Factory Drain,Ganga
+48,"M/s Simbhaoli Sugar Mills Ltd. (Brijnathpur Distillery Unit), Vill- Brijnathpur, Ghaziabad.",Distillery,Ghaziabad,1420,600,Kadrabad Drain,Kali-East
+319,"M/s Kisan Sahkari Chini Mills Ltd(Sugar Unit), Farrukhabad",Sugar,Kanpur,500,590,Drain,Ganga
+244,"Shakumbri Straw Product Ltd. Unit ll Village-Devri, Tehsil-Bilario,Moradabad",Pulp & Paper,Moradabad,800,560,Aril River,Ramganga
+760,"M/S SAF YEAST CO. Ltd. Sandila Industrial, Hardoi",Tannery,Unnao,800,560,,Ganga
+136,"Dhunseri Petrochem & Tea Ltd. (South Asian Petrochem Ltd.); P.O. Khanjanchak, P.S. - Durgachak,","Food, Dairy & Beverage (edible oil)",West Bengal,1104,552,,Ganga
+145,"M/s Hindustan Cocl Cola Beverages(P)Ltd, Mehndigunj, Raja Talab,Varanasi.","Food, Dairy & Beverage (Soft Drinks)",Varanasi,1080,540,Natural drain,Ganga
+307,"Shree Renuka sugars, City center, Behog PO, Poorba medinipore, 721651",sugar,West Bengal,720,520,,Ganga
+278,"Lakshmi Sugar Mills Co.Ltd.Iqbalpur,Distt. Haridwar Uttarakhand",Sugar,Dehradun,1032,512,,Ganga
+137,"Milk Food Ltd.Agwanpur Bhusan,Vice President","Food, Dairy & Beverage",Moradabad,173,500,Drain,Ramganga
+45,"M/s. Ghaziabad Organics Ltd (Distillery Division), Vill- Bhojpur, Modi Nagar, Ghaziabad",Distillery,Ghaziabad,1185,500,Kadrabad Drain,Kali-East
+275,"Uttam Sugar Mills Ltd., Unit - Barkatpur, Tehsil - Najibabad, Dist. Bijnor (U.P.)",Sugar,Bijnour,2700,500,Malan river/Bahera /Irrigation,Ganga
+705,"M/S United Provinces Tannery Co. Ltd. , Jajmau",Tannery,Kanpur,320,484,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+52,"National Industrial Corp. Ltd Raja -Ka- Sahaspur,Bilari Distt.-Moradabad(UP)",Distillery,Moradabad,410,480,,Ramganga
+744,"M/S Rahaman Industries Ltd. Site-III, Akarampur-Chakarampur, Unnao",Tannery,Unnao,800,480,City jail drain,Ganga
+191,"M/S United Paper boards Private Ltd.,Near industrial area,Patna-13",Pulp & Paper,Bihar,1091,475,Kurji Drain,Ganga
+758,"M/S Super House Ltd.(Chrome training Division), Site-2 Ind. Area, Unnao",Tannery,Unnao,560,450,into CETP conveyance,Ganga
+29,"M/s The Kisan Sahkari Chini Mills Ltd.,(Distellery Unit),Ghosi,District- Mau(U.P)",Distellery,Azamgarh,1950,450,,Ganga
+284,"Kisan Sahkari Chini Mills Ltd., Sitargang , Distt-US Nagar",Sugar,Haldwani,6250,450,,Ramganga
+124,"M/s Ekta Dairy Pvt.Ltd,UPSIDC,Malwan,Fatehpur","Food, Dairy & Beverage (Dairy)",Allahabad,600,450,UPSIDC drain,Ganga
+688,"M/S Super Tannery Ltd. , 187/170 , Jajmau",Tannery,Kanpur,608,435.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+132,"M/s Hidustan Equa Ltd, E 7, Site 1, Panki , Kanpur","Food, Dairy & Beverage",Kanpur,400,403,UPSIDC Drain,Ganga
+268,"M/S J.k. Sugar Ltd. Meerganj, Bareilly",Sugar,Bareilly,1200,400,"Into the River, Tributaries/Drain",Ramganga
+298,"Triveni Engineering & Industries Ltd Sugar Unit-MilakNarayanpur,Post-Dadiyal Distt.-Rampur(UP)",Sugar,Moradabad,8000,400,,Ramganga
+291,"M/s Indian Potash Ltd, Sakauti Tanda, Muzaffarnagar Road,Meerut",Sugar,Merrut,18000,400,Natural Drain,Kali-East
+321,"M/S Bata India Ltd.,Mokamaghat factory POHathidah-dist,Patna",Tannery,Bihar,1200,400,,Ganga
+310,"M/s Anand Agrochem India Ltd.,Gopi Ladhua, G.T. Road Aligarh",Sugar,Aligarh,625,400,,Kali-East
+222,"PSB Paper LTD., Beria Road, Bajpur, U S Nagar",Pulp & Paper,Haldwani,645,394,,Ramganga
+141,"Diamond Beverages Pvt. Ltd.; P-41, Taratala Road, Pin - 700088 P.S. Dankuni,","Food, Dairy & Beverage Beverage",West Bengal,760,380,CMC Drain,Ganga
+56,"M/s Lords Distillery Limited, Nandgunj, Ghazipur.",Distillery,Varanasi,727,365,,Ganga
+55,"M/s Tikaula Distillary, Tikaula, Mujaffarnagar",Distillery,Muzaffarnagar,1000,360,Drain,Kali East
+733,"M/S Model Tanners (INDIA) Pvt. Unit- 2.A22,23,24,UPSIDC Ind. Area, LTP, Banthar, Unnao",Tannery,Unnao,480,360,into CETP conveyance,Ganga
+726,"M/S Alladad Tannery (New Name- Rahman Industries Ltd.)A-7,8.9 Leather Technology Park Banthar, Unnao",Tannery,Unnao,480,360,into CETP conveyance,Ganga
+34,"M/s UP Co operative Sugar Factory Federation Ltd., (Distillery) Anoopshahr, Distt: Bulandshahr.",Distellery,Bhulandshahar,500,360,,Ganga
+165,"M/S J.S. International Ltd. Leather, Technology Park,B-32 to B-47 Banthar, Unnao",Other (Slaughter House),Unnao,500,350,City Jail drain,Ganga
+745,"M/S Sadaf Enterprises Exposts(P) Ltd. Industrial Area, Akarampur, Unnao",Tannery,Unnao,400,350,_,Ganga
+166,"M/S A.O.V. Exports Pvt. Ltd. D-1, D-2 Ind. Area site-1 Unnao",Other (Slaughter House),Unnao,700,350,Loni drain,Ganga
+43,"Mohit Petro Chemicals Pvt. Ltd, 9th Km. stone, Nagina road, Bijnor",Distillery,Bijnor,600,350,,Ganga
+42,"Jain Distillery, 8th Km, Stone, Nagina road, Bijnor",Distillery,Bijnor,600,350,,Ganga
+130,"M/s. Dinesh Oils Ltd. D-12,13,14, Industrial Area, Panki-3, kanpur nagar","Food, Dairy & Beverage",Kanpur,300,302,U.P.S.I.D.C..Drain,Ganga
+41,"Dwarikesh Sugar Industries Ltd, (Distillery Unit), Unit-Dwarikesh Nagar P.O-Bundki, Tehsil-Nagina, Distt- Bijnor",Distillery,Bijnor,415.1,300,,Ganga
+69,"M/s Shri Lakshmi Cotsyn Ltd.,Gudhrauli,Aung,Fatehpur","Dying, Textile & Bleach",Allahabad,500,300,Pandu,Ganga
+33,"M/S Superior Industries Ltd.(Distellery Division), C.B. Ganj, Bareilly",Distellery,Bareilly,600,300,,Ramganga
+248,"M/s Shri Omkar Paper & Board Mills(P)Ltd,D-6, 7 Industrial Area, Ramnagar,Chandauli",Pulp & Paper,Varanasi,500,300,Ghuraha Nallah,Ganga
+747,"M/S ZAM-ZAM Tanners, Kundan Road, Unnao",Tannery,Unnao,400,300,City Jail drain,Ganga
+129,"M/S Kripa Ram Dairy Pvt. Ltd., Village- Bhojpur, Tahsil- Modinagar, Ghaziabad","Food, Dairy & Beverage (Dairy)",Ghaziabad,375,300,Kadrabad Drain,Kali-East
+282,"M/s Brijnathpur Sugar Mills, (A unit of Simbhaoli Sugar Mills Ltd.), Vill- Brijnathpur, Hapur, Ghaziabad.",Sugar,Ghaziabad,3000,300,Kadrabad Drain,Kali-East
+143,"Patana Dairy, Patna","Food, Dairy & Beverage (Dairy)",Bihar,600,300,,Ganga
+283,"M/s Modi Sugar Mills, Modi Nagar, Ghaziabad",Sugar,Ghaziabad,3000,300,Kadrabad Drain /Reuse for cooling,Kali-East
+174,"M/S ORDENANCE FACTORY, KALPI ROAD, KANPUR-9",Others (Ferrous),Kanpur,290,290,Pandu River,Ganga
+123,"M/S Annapurna Carpet Ltd. Nakahara road, Mirzapur","Dying, Textile & Bleach",Sonbhadra,320,280,Lohadi drain,Ganga
+72,"M/s Annapurna Carpet Ltd. Nakahara road,Mirzapur","Dying, Textile & Bleach",Allahabad,320,280,Natural drain/Lohadi drain,Ganga
+24,"M/s. Teva API India Ltd, A- 2/1, A-2/2, UPSIDC Industrial Area, Bijnor Road,",Chemical (Pharmaceutic,Bijnor,1200,265,,Ganga
+184,"M/s LML Ltd., C 10, Site 2, Panki , Kanpur (East Block)",Others (Scooter),Kanpur,200,250,UPSIDC Drain,Ganga
+185,"M/s LML Ltd., C 10, Site 2, Panki , Kanpur(West Block)",Others (Scooter),Kanpur,200,250,UPSIDC Drain,Ganga
+161,"M/s Al-Saqib Exports Pvt. Ltd., Vill.- Alipur, Hapur Road, Meerut",Other (Slaughter,Merrut,300,250,Drain,Kali-East
+258,"M/s Oswal Overseas Ltd.Suagr Division Nawabganj,Bareilly",Sugar,Bareilly,2500,250,East Bahgul,Ramganga
+246,"M/S Bajaj Kagaj Udyog, 112, Jamuka, Unnao",Pulp & Paper,Unnao,2500,250,Loni drain,Ganga
+254,"M/s The Kisan Sahkari Chini Mills Ltd.,Ghosi,District-Mau(U.P)",Sugar,Azamgarh,5162,250,Tamsa River/Local drain,Ganga
+190,"M/s OTR Papers P. Ltd. B-4, Ind. Area, Sik. Distt. Bulandshahr",Pulp & Paper,Bhulandshahar,270,227,Industrial drain to Karvan river,Kali-East
+134,"M/s Kanpur Dugh Utpadan Sahakari Sangh, Kanpur","Food, Dairy & Beverage (Dairy)",Kanpur,200,220,Municipal Drain,Ganga
+300,"Dhampur Sugar Mills Ltd,Asmali,Vill. & Post- Asmali,Tehsil- Shambal,Dist.Moradabad,(U.P) Pin.244304",Sugar,Moradabad,540,220,,Ramganga
+737,"M/S Rohit Surfactant (New Name-Leyoan Global Ltd.)LTP. Banthar, Unnao",Tannery,Unnao,288,216,into CETP conveyance,Ganga
+729,"M/S Calico Trends,, A- 36-35, Leather Technology Park Banthar, Unnao",Tannery,Unnao,288,216,into CETP conveyance,Ganga
+46,"M/s Modi Distillery, Modi Nagar, Ghaziabad",Distillery,Ghaziabad,400,216,Kadrabad Drain,Kali-East
+482,"M/S Northern Tannery , 150 Ft. Road , Jajmau",Tannery,Kanpur,296,207.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+140,"Britannia Industries Ltd.; 15, Taratala Road, PO & PS Taratara, Kolkata-700088","Food, Dairy & Beverage",West Bengal,238,206,Nikashi Nullah,Ganga
+679,"M/S Sultan Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,293,205.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+4,"M/S Merino Industries Ltd., Village- Achheja, P.O.- Hapur, Ghaziabad",Chemical,Ghaziabad,1500,200,Kadrabad Drain,Kali -East
+297,Rudra-Bilas Kisan Sahkari Chini Mills Ltd Bilaspur-244923 (distt.-Rampur,Sugar,Moradabad,2215,200,,Ramganga
+739,"M/S Super Tannery Ltd. Unit- III, LTP,Banther, Ind. Area, Unnao",Tannery,Unnao,288,200,into CETP conveyance,Ganga
+168,"M/s. Small Arms, Kalpi Raod, Kanpur",Other (Small Arms Products),Kanpur,180,200,Ganda Nala,Ganga
+162,"M/s Al-Faheem Meatex Pvt. Ltd., Vill.- Alipur, Hapur Road, Meerut",Other (Slaughter House),Merrut,286,200,Drain,Kali-East
+678,"M/S Sultan Tanners , 230 Jajmau Road , Jajmau",Tannery,Kanpur,272,195.4,,Ganga
+748,"M/S Iqbal Leather Ltd. C-2 Ind. Area, Site-2, Unnao",Tannery,Unnao,320,180,into CETP conveyance,Ganga
+115,"M/s Thread India Ltd., Chaubepur, Kanpur","Dying, Textile & Bleach",Kanpur,185,180,,Ganga
+36,"M/s Jagatjeet Industries Ltd. 4A-1/1, 1/2 & A-3/2, Ind. Area, Sik. Distt. Bulandshahr",Distillary,Bhulandshahar,360,174,Industrial drain to Karvan river,Kali-East
+611,"M/S Lari Tannery(Moh. Ishaq, Moh. Ismile) , Jajmau Road , Jajmau",Tannery,Kanpur,240,173,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+563,"M/S Indian Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,240,173,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+19,"M/s Government Opium and Alkaloid Works, Ghazipur",Chemical (Opium and Alkaloid),Varanasi,200,170,River Ganga,Ganga
+757,"M/S Super House Ltd.(Goat Division), Site-2 Ind. Area, Unnao",Tannery,Unnao,235,165,into CETP conveyance,Ganga
+257,"M/s Kesar Enterprises Suagr Division Baheri,Bareilly",Sugar,Bareilly,650,162.5,Kichha River,Ramganga
+44,Doon Valley Distillers (AD),Distillery,Dehradun,112,154.8,,Ganga
+751,M/S Crescent Tanners(Unit-1) Leather Complex Site-2 Unnao,Tannery,Unnao,200,150,into CETP conveyance,Ganga
+196,"M/s Uttranchal Pulp & Paper Mills (P) Ltd.,Khasra No. 29, 2ndKm Manglore - Deoband Road,Village –Mundet , Roorkee,Dist. Haridwar",Pulp & Paper,Dehradun,450,150,,Ganga
+255,"M/s The Kisan Sahkari Chini Mills Ltd.,Rasra,District-Balia(U.P.)",Sugar,Azamgarh,1890,125,Tamsa River/Local drain,Ganga
+144,"M/s Dugdh Utpadak Sahkari Sangh Limited, Industrial Area, Ramnagar, Chandauli.","Food, Dairy & Beverage (Dairy)",Varanasi,120,120,UPSIDC Drain,Ganga
+754,"M/S Leader Fabrics, D-16 Ind. Area Site- 2, Unnao",Tannery,Unnao,160,120,into CETP conveyance,Ganga
+624,"M/S Rizwan Tanning Ind. , Sanjay Nagar , Jajmau",Tannery,Kanpur,160,115,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+708,"M/S Upper India Pvt.Ltd. , 38/32 , Jajmau",Tannery,Kanpur,160,115,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+721,"M/S Zaz Tannery , 150 Ft. Road , Jajmau , Kanpur",Tannery,Kanpur,16,115,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+674,"M/S Star Tannery , 19 , Ramrai Sarai , Jajmau",Tannery,Kanpur,160,115,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+555,M/S Hindustan Tannery Pvt. Ltd. Jajmau,Tannery,Kanpur,163,114,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+596,"M/S Kamaal Tanning Ind. , 43/36 , Shitla Bazar , Jajmau",Tannery,Kanpur,160,114,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+133,"M/s Propene Products Ltd., Kalpi Road, Bhauti, Kanpur","Food, Dairy & Beverage",Kanpur,200,110,Pandu River,Ganga
+13,"M/s Kribhco Shyam Fertilizer Limited, Jalalabad Road Shajhanpur",Chemical (Fertilizer),Bareilly,24000,110,Garrha/ Gari Nala,Ramganga
+1,"Jubilant Industries Limited (Polymer Unit) Bhartiagram, Gajraula, District- JP Nagar",Chemical (polymer),Bijnour,206,104.2,,Ganga
+664,"M/S Shalu Tanners(Isara Tannery)33,34 A , Idgah Road , Jajmau",Tannery,Kanpur,144,102.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+495,"M/S Penja Tanning Ind. Pvt. Ltd. , 104/90(23a) , Sanjay Nagar",Tannery,Kanpur,144,100.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+759,"M/S Super House Ltd.(Shole Division), Site-2 Ind. Area, Unnao",Tannery,Unnao,160,100,into CETP conveyance,Ganga
+735,"M/S Oxford Tanners, Leather Technology Park Banthar, Unnao",Tannery,Unnao,140,100,into CETP conveyance,Ganga
+736,"M/S Pacific Export, A- 33, Leather Technology Park Banthar, Unnao",Tannery,Unnao,145,100,into CETP conveyance,Ganga
+635,"M/S Sabra Leather Finisers , 94 E , Wajdipur , Jajmau",Tannery,Kanpur,64,97.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+562,M/S Indian National Tannery Purani Chungi Jajmau,Tannery,Kanpur,128,92.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+125,"M/s Dugdh Utpadah Sahkari Sangh Ltd.,Talab Tiwari,Allahabad","Food, Dairy & Beverage (Dairy)",Allahabad,180,90,,Ganga
+749,"M/S Calico Trends, 17-Leather Complex Site-2, Unnao",Tannery,Unnao,120,90,into CETP conveyance,Ganga
+730,"M/S Everest Tannery Pvt. LTP Banthar, Unnao",Tannery,Unnao,120,90,into CETP conveyance,Ganga
+738,"M/S Ruksh International Leather Technology Park Banthar, Unnao",Tannery,Unnao,120,90,into CETP conveyance,Ganga
+308,"M/S. Khaitan (India) Ltd. Khaitan Nagar PO Palasy, PS Kaliganj Dist - Nadia Pin - 741157",Sugar,West Bengal,395,90,,Ganga
+364,"M/S Asia Tannery Pvt.Ltd. , Purani Chuggi , 1 A , Jajmau",Tannery,Kanpur,120,86.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+682,"M/S Sunrise Tannery , 150 Ft. Road , Jajmau , Kanpur",Tannery,Kanpur,120,86.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+712,"M/S Wasif Tannery , 150 Ft. Road , Jajmau",Tannery,Kanpur,120,86.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+556,"M/S Homera Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,120,86.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+138,"M/S Hindustan coca cola bewarages Pvt.Ltd,E-1,Industrial area,Patliputra,Patna-13","Food, Dairy & Beverage (Soft Drinks)",Bihar,150,85,Industrial area drain,Ganga
+752,"M/S GBS Tanners B-6, Site-2, Industrial area Unnao",Tannery,Unnao,120,85,into CETP conveyance,Ganga
+469,"M/S New Light Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,120,84,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+173,"M/s Lohiya Packaging Manufacturing, Chauberpur , Kanpur",Others (Electroplatin g),Kanpur,130,80,Noon River,Ganga
+728,"M/S Calico Impex, Leather Technology Park Banthar, Unnao",Tannery,Unnao,120,80,into CETP conveyance,Ganga
+182,"M/S Field Gun, Kalpi Raod, Kanpur",Others (Ordinace Equipments),Kanpur,68,78,Ganda Nala,Ganga
+743,"M/S Mustang Leather Pvt. Ltd. Magarwara, Unnao",Tannery,Unnao,96,72,_,Ganga
+613,"M/S Leather Imbosing , Iqbal Street , Jajmau",Tannery,Kanpur,100,71.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+727,"M/S Allied Eximes A-36 Leather Technology Park Banthar, Unnao",Tannery,Unnao,96,70,into CETP conveyance,Ganga
+750,M/S Crescent Tanners(Unit-2) Ind. Area Site-2 Unnao,Tannery,Unnao,100,70,into CETP conveyance,Ganga
+346,"M/S Rahman Ind.Ltd. (Allahdad Tannery) , 99/85a , Wajidpur , Jajmau",Tannery,Kanpur,96,69.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+344,"M/S Alig International , 150 Ft. Road , Jajmau",Tannery,Kanpur,96,69.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+335,"M/S Aijaj Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,96,68.7,Common Conveyance Nigam/ over land,Ganga
+392,"M/S Euroasia Leather Ltd. , 101/87 B (A- 1) Wajidpur Jajmau (Tajjuvar Husain Ki Tannery)",Tannery,Kanpur,96,68.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+612,"M/S Leather Age (Acme Tanners) , Hidustan Compound , Jajmau",Tannery,Kanpur,96,68.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+697,"M/S Tanners India , 38 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,96,68.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+472,"M/S New Universal Tannery , 419/378 Jajmau",Tannery,Kanpur,96,67.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+486,"M/S Pacific Leather Finisers , 197/189 , Ramrai Sarai , Jajmau",Tannery,Kanpur,96,67.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+508,"M/S Rahman (Ind.) Export Pvt.Ltd. ,16d",Tannery,Kanpur,96,67.2,Common Nigam/ over land,Ganga
+467,"M/S New Light Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,96,67.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+322,"M/S Bata India Ltd.,Bataganj,Patna-18",Tannery,Bihar,100,66,,Ganga
+35,"M/S United spirits Ltd.,Hathidah,Mokama,Patna",Distellery,Bihar,640,66,,Ganga
+732,"M/S Model Exim (Unit-II, A-32) Leather Technology Park Banthar, Unnao",Tannery,Unnao,100,65,into CETP conveyance,Ganga
+432,"M/S Merit Leather Finisers , 414 , Sanjay Nagar , Jajmau",Tannery,Kanpur,88,61.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+756,"M/S Sultan Tanneries & Leather Products D-16, Site-II, Unnao",Tannery,Unnao,80,60,into CETP conveyance,Ganga
+755,"M/S Model Tanners (INDIA) Pvt. Ltd. 97/17 8/3, UPSIDC Ind. Area Site-II, Unnao",Tannery,Unnao,100,60,into CETP conveyance,Ganga
+345,"M/S Alig Ind. , 36 A ,150 Ft. Road Jajmau , Kanpur",Tannery,Kanpur,80,58,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+709,"M/S Venus Ind. , Jajmau Road , Jajmau",Tannery,Kanpur,80,57.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+407,"M/S Farhat Zabi Ki Tannery , 175/158 B-4 , Bhuriyaghat , Jajmau",Tannery,Kanpur,80,57.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+690,"M/S Supreme Tanning Ind. , 104/90 , A-7 ,",Tannery,Kanpur,80,57.5,Common Channel of U.P. Jal Nigam/ over land,Ganga
+542,"M/S Habib Tannery Pvt.Ltd. , 150 Ft. Road , Jajmau",Tannery,Kanpur,80,57,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+440,"M/S Model Tanners , Shitla Bazar , Jajmau",Tannery,Kanpur,80,56,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+498,"M/S Pioneer Leather Finisers Pvt.Ltd. , 89/75 , 150 Ft. Road , Jajmau",Tannery,Kanpur,80,56,Common Conveyance,Ganga
+28,"M/s Nibi steels Ltd.(Chemical division),Jamdih,Ghosi,District-Mau(U.P.)",Distellery,Azamgarh,80,56,,Ganga
+461,"M/S Nawratan Tannery , 532 , 150 Ft. Road , Jajmau",Tannery,Kanpur,80,56,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+740,"M/S Upper India Tannery A-40 LTP. Banthar, Unnao",Tannery,Unnao,72,54,into CETP conveyance,Ganga
+108,"M/s Saroj Textile Pvt. Ltd. Site-1, Panki , Kanpur","Dying, Textile & Bleach",Kanpur,50,53,UPSIDC Drain,Ganga
+181,"M/s HAL, Chakeri Kanpur",Others (Mfg & Reparing of Air Craft),Kanpur,32,52,Nagar Nigam,Ganga
+532,"M/S Greater Arafat Tannery Pvt. Ltd. 12 C , 150 Ft. Road , Jajmau",Tannery,Kanpur,72,51.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+753,"M/S Kings International Ltd. D-13, C-19, Site-2 Ind. Area, Unnao",Tannery,Unnao,80,50,into CETP conveyance,Ganga
+741,"M/S Arifi Tanners 6, Akarampur, Unnao",Tannery,Unnao,80,50,City jail drain,Ganga
+15,"Jubilant Industries Limited (Fertiliser Unit) Bhartiagram, Gajraula, District- JP Nagar, U.P. - 244223",Chemical (Fertilizer),Bijnour,620,50,,Ganga
+548,"M/S Haris Leather Finisers , 150 Ft. Road , Jajmau",Tannery,Kanpur,69,48,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+687,"M/S Super Style Tanners Pvt.Ltd. 79 , Wajidpur , Jajmau",Tannery,Kanpur,64,45.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+507,"M/S RAHIM TANNERS (Sara International), 13 B , JAJMAU",Tannery,Kanpur,64,45,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+663,M/S Shalimar Leather Industries 74 A 150 Jajmau,Tannery,Kanpur,60,43.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+348,"M/S Allied Lether & Leather Prod. 150 Ft. Road , Jajmau",Tannery,Kanpur,60,43,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+535,"M/S Gujrat Tanners , 104/90 , Sanjay Nagar , Jajmau",Tannery,Kanpur,60,42.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+23,"M/s Deys Medical Stores Manu.(U.P) Ltd.,UPSIDC,Naini, Allahabad",Chemical (Pharmaceutic al),Allahabad,50,40,Ganga/UPSIDC drain,Ganga
+339,"M/S Ajij Leather Finisers , 171/155 , Bhuriyaghat , Jajmau",Tannery,Kanpur,52,37.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+147,"M/s Ultratech Cement Ltd., Unit - Aligarh Cement Works,",Other (Cement),Aligarh,74.53,37.3,,Kali-East
+725,"M/S Amar Brothers Global Pvt. Ltd, Shivrajpur Manpur, G.T. Road, Kanpur",Tannery,Kanpur,35,37,,Ganga
+731,"M/S Islam Tanners Pvt. Plot no. B-10 LTP Banthar, Unnao",Tannery,Unnao,48,36,into CETP conveyance,Ganga
+347,"M/S Allied Leather Finisers , 46 C -3 , Gajjupurwa , Jajmau",Tannery,Kanpur,51,35.6,,Ganga
+371,"M/S Bharat Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,35.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+416,"M/S Firoj Tanners(I) , Iqbal Street , Jajmau",Tannery,Kanpur,48,35.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+616,"M/S Leather World , 184 A-1 , Wajidpur , Jajmau",Tannery,Kanpur,48,34.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+325,"M/S Afaq Export , Lucknow Road , Rasulabad , Kanpur",Tannery,Kanpur,48,34.6,Common Conveyance,Ganga
+665,"M/S Shivan Tannery , Jajmau Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+370,"M/S Best Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+326,"M/S Aman Tanners , 104/98(20) , Sanjay Nagar , Jajmau",Tannery,Kanpur,49,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+374,"M/S Carvan Tanners , 103 , 104 A , Wajidpur , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+543,"M/S Hafiz Sons Tannery , 93 A , Wajidpur , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+632,"M/S S.S.Tanners (Ayaz Tanners), 104/90 A (B) Wajidpur, Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+631,"M/S S.R.Glue Works , (Tanners Point) Ahmad Nagar , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+571,"M/S Iqbal Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+551,"M/S Hazi Badde Tannery , Makku Said Ka Bhatta , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+579,"M/S Islam Tanners , 150 Ft. Road , Jajmau , Kanpur",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+694,"M/S Taj Traders , 104/90 A (16)A , Sanjay Nagar , Jajm",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+329,"M/S Abdulla Tanners Pvt.Ltd. , 16 B , Gajjupurwa , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+675,"M/S Star Tanning Ind. , 19 Laltupurwa , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+704,"M/S Unique International , 980 D , Wajidpur , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+711,"M/S Wahid Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+691,"M/S Swan Tanning Ind, 199/201 , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Nigam/ over land,Ganga
+719,"M/S Zaz Impex , Shitla Bazar , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+720,"M/S Zaz Sons Export Ltd. , 4 B , Shitla Bazar , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+544,"M/S Hamid Leather Finisers , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+541,"M/S Habib Leather Finisers(Habib Tannery) , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+330,M/S Ahamad Leather Ind. 102/88 Jajmau,Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+373,"M/S Bright Tanning Ind. , Iqbal Street , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+393,"M/S Everest Export , 175/158 B 3 , Bhuriyaghat , Jajmau",Tannery,Kanpur,48,34.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+355,"M/S Aman Tanners(Unit-2) , 104/90 A ,(17a) Sanjay Nagar",Tannery,Kanpur,48,34.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+539,"M/S H.K.Tanning , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,34.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+615,"M/S Leather Tend (Fayaj Tanners)D.T.S. Road , Jajmau",Tannery,Kanpur,48,34.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+361,"M/S Asha Export (Asha Hides) 466/868 , Near State Bank , Jajmau",Tannery,Kanpur,48,34.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+376,"M/S Century Leather , 82 A , Wajidpur , Jajmau",Tannery,Kanpur,48,34.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+450,"M/S Rahman Ind. Ltd.N.C & S (Allahdad Unit-2) 97/83 , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+465,"M/S New Era Enternational , 16 C , Gajjupurwa , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+428,M/S Mahboob Sons 104 /90 Sanjay Ngr. Kanpur,Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+433,"M/S Meraj Tanning Ind. 102/87, Wajidpur , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+436,"M/S Mercury Leather Finisers, 265 , Wajidpur , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+455,M/S Nadiri Lather Finishers 150 Road Jajmau,Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+454,M/S Nadari Export 150 Feed Road Jajmau,Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+452,"M/S N.S. Tanners , Unit-2 , 83a , Wajidpur , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+516,"M/S Rux International Pvt.Ltd. , 50a , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+504,"M/S R.A.Trade & Ind. , 187/180 A , Laltupurwa , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+484,"M/S Orient Tanning Ind. , 5 Block B , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+500,M/S Popular Tannery(Royal Tanners ) Jajmau,Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+494,"M/S Penja Leathers , 104/90(24a)Sanjay Nagar , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+471,"M/S New Moon Light Tannery , Makku Said Ka Bhatta , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+453,"M/S Nadari Tanning Ind. , 96 A , Wajidpur , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+503,"M/S Quayum Leather , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+505,"M/S R.K. Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+487,"M/S Pacific Leather Pvt.Ltd. , 108/200 , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+485,"M/S Oversease Tanning Corporation , 3 B , Jajmau",Tannery,Kanpur,48,33.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+50,"The Bazpur Coop. Sugar Factory Ltd. Distillery Unit, Bazpur, US Nagar, Uttarakhand",Distillery,Haldwani,130,32.5,,Ramganga
+96,"M/s K.P.Chemi Colour, Panki, Kanpur","Dying, Textile & Bleach",Kanpur,30,32,UPSIDC Drain,Ganga
+762,"M/S Kidco Leather Finishers (p) Ltd. Plot No. 11,12 Site-2 Ind. Area, Unnao",Tannery,Unnao,40,30,Loni drain,Ganga
+74,"M/S Ayudh Parachute Nirmani (O.P.F.), Naipior Road, Kanpur","Dying, Textile & Bleach",Kanpur,42.85,30,KNN Drain,Ganga
+131,"M/s Tasty Dairy Specialties Ltd., C2, C5, Site 5, Panki , Kanpur","Food, Dairy & Beverage (Dairy)",Kanpur,25,30,UPSIDC Drain,Ganga
+761,"M/S Allied Leather Finishers Pvt. Ltd. F- 27,28 Site-2 Ind. Area, Unnao",Tannery,Unnao,100,30,Loni drain,Ganga
+734,"M/S Northern Tannery A-42, 47 LTP Banthar, Unnao",Tannery,Unnao,70,30,into CETP conveyance,Ganga
+553,"M/S Himalya Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+552,M/S Hilton Tanning Ind. 197 / 189 Ramraisarai Jajmau,Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+658,"M/S Seema Tanning Ind. Pvt. Ltd. , 104/90 A(16) , Wajidpur , Jajmau",Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+646,M/S Sallan Enterprises (Sadab Enterprises) Sanjay Ngr. 104 /90 A Jajmau,Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+379,"M/S Classic Tanning Ind. , 102/88, Wajidpur , Jajmau",Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+649,"M/S Shams Leather Finisers, 150 Ft. Road , Jajmau",Tannery,Kanpur,40,29,,Ganga
+639,"M/S Sagun Ind. , 94 A , Wajidpur , Jajmau",Tannery,Kanpur,40,29,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+602,M/S Khailil Ki Tannery Ansari Leather Finishers Haddi Meel Chauraha,Tannery,Kanpur,40,28.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+413,"M/S Finised Leather Job Work , Jajmau",Tannery,Kanpur,40,28.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+387,"M/S Delhi Tannery , 395/366 , Shitla Bazar , Jajmau , Kanpur",Tannery,Kanpur,40,28.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+457,"M/S Naj Leather Finisers , 14 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,40,28,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+501,"M/S Prime Tanners , 13 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,40,28,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+446,"M/S Mona Tanning Ind. , Mona Nagar , Jajmau",Tannery,Kanpur,40,28,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+437,"M/S Merit Leather Prod. , 91 A , Wajidpur , Jajmau",Tannery,Kanpur,40,28,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+439,"M/S Mobin Tanners , 91 A , Wajidpur , Jajmau",Tannery,Kanpur,40,28,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+6,"M/S Pecock Pigment Pvt.Ltd.(New Name Axis Nirman and industries Ltd.), G.T. Road, KANPUR",Chemical,Kanpur,24,26,Noon River,Ganga
+110,"M/s Shiva Industries, 26 C, Site -1, Panki , Kanpur","Dying, Textile & Bleach",Kanpur,20,25,UPSIDC Drain,Ganga
+83,"M/s Cawnpore Wollen Mills, Civil Lines, Kanpur","Dying, Textile & Bleach",Kanpur,25,25,KNN Drain,Ganga
+172,"M/s International Electron Devices, Site 5, Panki, Kanpur",Others (Electroplatin g),Kanpur,22,24,UPSIDC Drain,Ganga
+592,"M/S Junaid Tanning Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,40,23.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+699,"M/S Tannesco , 91 A , Wajidpur , Jajmau",Tannery,Kanpur,32,23.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+586,"M/S Javed Tannery , 480/379 , Gajjpurwa Jajmau",Tannery,Kanpur,32,23.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+600,"M/S Kasif Tannery , Iqbal Street , Jajmau",Tannery,Kanpur,40,23.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+670,"M/S Society Leather , 85 A Wazidpur Jajmau",Tannery,Kanpur,32,23.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+389,"M/S Dawn Tanning Ind.(Abida Tanning Ind.)76 A , Idgah Road , Jajmau",Tannery,Kanpur,32,23.4,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+152,"Eveready Industries India Ltd. Unit National Carbon Plant; 5, Rustomjee Parsee Road, Kolkata-700002",Other (Dry Cell Battery),West Bengal,45,22.5,,Ganga
+523,"M/S Globe Ind. Corporation(Unit-2) Sanjay Nagar , Jajmau (New Globe Exim)",Tannery,Kanpur,30.4,22.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+599,"M/S Karamat Tanning Ind. , Sanjay Nagar , Jajmau",Tannery,Kanpur,30.4,22.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+158,"M/s Slaughter House, Colonelganj, Kanpur",Other (Slaughter House),Kanpur,2,21,Drain,Ganga
+547,"M/S Haq Tanners , 97 A , Wajidpur , Jajmau",Tannery,Kanpur,28,20.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+483,"M/S Nusrat Tannery Pvt.Ltd. , 22/19 , Gajjpurwa , Jajmau",Tannery,Kanpur,28,19.6,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+667,"M/S Shubhan Tanners , 43/36 A , Shitla Bazar , Jajmau",Tannery,Kanpur,24,17.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+566,"M/S International Tanning Ind. , Shitala Bazar , Jajmau",Tannery,Kanpur,24,17.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+655,"M/S Sartaj Tanners , Wajidpur , Jajmau",Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+654,"M/S Sarik Tanners , 786 , Chabilepurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+696,"M/S Talat Leather Pvt.Ltd. 29 A , Jajmau(Tasmiya Leathe Pvt.Ltd.)",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+683,"M/S Sunshine Tanning Ind. , 482-83 , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,,Ganga
+686,"M/S Super Leather Finisers , 406 , Sanjay Nagar , Jajmau",Tannery,Kanpur,24,17.3,,Ganga
+672,M/S S.P. Tanners 785 Wazidpur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+669,M/S Skin Finishers ( Shahid Tanners ) Dargah Sarif Road Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+668,M/S Sikandar Tannery Pvt.Ltd.(Allahdad Tannery Unit-3) Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+351,"M/S Alrahbar Leathers Pvt.Ltd. 173/157 , Bhuriyaghat , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+659,"M/S Shahid Tannery , 53 , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+717,"M/S Z.A. Leather , 42/41 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+718,M/S Z.R. Leather Finishersm Vajidpur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+716,"M/S Yusuf Enternational , 174 , Wajidpur , Kanpur",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+723,"M/S Zinat Tanners , 183 A , Ramrai Sarai , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+700,"M/S Tej Ind. , 35 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+706,M/S Universal Tanning Ind. 407 /377 A Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+681,"M/S Sunrise Leather Finisers, 66 Ind. Area , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Nigam/ over land,Ganga
+698,"M/S Tanners Point(S.R.Glue) 139 , Ahmad Nagar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+334,"M/S Ahmad Tanning Ind. , 3 B , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+336,"Aisha Tanning Ind. , 3 A , 150 Fit Road Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+332,"M/S Ahmad Bilal Ki Tannery , 187/183 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+333,"M/S Ahmad International , 367,368 , A , Sanjay Nagar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+677,"M/S Suleman Tanning Ind. , 90/76 B(K) Idgah Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+337,"M/S Ajanta Tanning Ind. , 90/76 B , Idgah Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+703,"M/S Union Tanners , 104/90 A , Sanjay Nagar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+702,"M/S Triveni Tanners , 325/302 , Jajmau Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+366,"M/S Aslam Tanners , 860 Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+368,"M/S Baba Hide(Juned Leather Finisers) , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+359,"M/S Arafat Tanners(N.J.Tanners) 201/194 , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+648,"M/S Salwan Tannery , 8/5-B , Asarfabad , Jajmau",Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+633,"M/S Saba International , 104/90a(28c) , Sanjay Nagar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+388,"M/S Diamond Tanners , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+390,"M/S Eagle Tannery , Makku Said Ka Bhatta , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+395,"M/S Everest Tanning Ind. , (Unit-2) , 184 B-1 , Bhuriyaghat , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+394,"M/S Everest Tanners , 184 C-2 , Bhuriyaghat , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+372,"M/S Blue Star Finisers , 996-999 , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+401,"M/S F.R.Leather , 150 Ft. Road , Jajmau",Tannery,Kanpur,8,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+398,"M/S Evergreen Tannery , 90 A , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+378,"M/S Classic Tanners , 63 , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+375,M/S Central Leather Finishers 112 A /4 Wazidpur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+642,"M/S Sajid Tanners , 361,1 D , 30 B/2 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+386,"M/S Decent Leather Finisers , 40/39 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+385,M/S Danish Tanners 913 Wazidpur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+383,"M/S Crown Tanning Ind.(Naw Durga Tannery) , 62 A , Wajidpur, Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+382,"M/S Crown Tanners(Perfect Tanners) 531 , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+381,"M/S Crown Tanners , 192/184 , Ramrai Sarai , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+647,"M/S Salu Tanners , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+644,"M/S Saliq Leather Finisers, Plot No. 53 ,",Tannery,Kanpur,25,17.3,Common Channel of U.P. Jal Nigam/ over land,Ganga
+643,"M/S Sajid Tanners (Khalid Tanners) ,86 A Wajidpur, Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+636,"M/S Saddam Tanners , 93/98 , Gajjpurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+640,"M/S Sahara Tanning Ind. , 104-C-1 , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+657,"M/S Saira Ind. , 35 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+662,"M/S Shakoor Tannery , 180 , Laltupurwa , Jajmau",Tannery,Kanpur,24,17.3,,Ganga
+660,"M/S Shaukat Ki Tannery(Trade House), 8/5 B, Asharfabad, Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+327,"M/S Asif Leather Finisers , 17 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+352,"M/S Alsaba Tanners , 3-1 B , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+340,"M/S Akhatar Tanners , 112 A , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+350,"M/S Alminjan Tanning Ind. , 94 A , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+601,M/S Kazi Leather Industries Chhabeelepurwa Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+629,"M/S S.A.Tanning Ind. , 3 B , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+610,"M/S Kohinoor Tanners , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+603,"M/S Khalid Leather Finisers , 3 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+549,"M/S Harun Tanning Ind. , Iqbal Street , Jajmau",Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+550,"M/S Hayat Tannery , Moti Nagar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+559,"M/S Imperial Leather Finisers Pvt.Ltd. , Chabilepurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+558,"M/S Ilahai Tannery , 4 3/36 , Sitla Bazar , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+564,"M/S Insha Leather Finisers , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+565,"M/S International Tanning Ind. , 645 , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+567,"M/S Hazi Iqabal And Co. Purana Nam Naj Tanning Ind. Ram Rai Sarai 17 A /C , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+568,"M/S Iqbal & Co. , Asarfabad , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+589,"M/S Jem Tanners , 112a/3 , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+573,"M/S Irfan Tanners , 75 A , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+583,M/S Jajmau Leathers Fifnishers (Bihari Tennery)Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+582,"M/S J.S. International , 38 B , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+580,"M/S Israt Ki Tannery , Laltupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+420,M/S Globe Tannery Allahdad Unit -1 99/85 Jajmau,Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+598,"M/S Kanpur Tannery , 9/6 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+595,"M/S Kadir Ind. ,(Newada Tanners) Bhuriyaghat , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+411,"M/S Famous Tannery , 163/165 , Laltupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+408,"M/S Farjam Tanners , 416 A Purani Chungi Jajmau Road",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+417,"M/S Firoj Tanners(Ii) , Iqbal Street , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+415,"M/S Firoj Ki Tannery , Upsana Tannery Lane ,Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+626,"M/S Roshan Leather , 9/10 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+623,"M/S Rider Tanning Ind. , 247 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+621,"M/S Liyakat Leather Finisers(Aman Tannery) Iqbal Street , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+419,M/S Gazal Tanning Ind. 104 /90 1a Wazid Pur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+627,"M/S Roshan Tanners, Laltoopurwa, Jajmau",Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+531,"M/S Goori Tanners(Kamrudeen Ki Tannery) 179 , Laltupurwa",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+530,"M/S Goodwill Tanners , 98 A , Wajidpur , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+537,"M/S Guljar Oversease , Hindustan Compoung , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+538,M/S H Rahman Tanning Industries 101 /87 Wazidpur Jajmau,Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+540,"M/S H.R.Traders , Chabilepurwa , Jajmau , Kanpur",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+534,"M/S Guddu Ahmad Ki Tannery , Bhuriyaghat , Jajmau",Tannery,Kanpur,25,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+524,"M/S Globe Tanners , 50 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,17.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+506,"M/S R.K.Leather Finisers , Wajidpur , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+514,"M/S Rajala Tannery(Rajjak Tannery) 189/172 ,Dargha Sarif Road , Jajmau",Tannery,Kanpur,25,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+517,"M/S Firoj Tanners(Ii) , Iqbal Street , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+520,M/S Globe Tannery Allahdad Unit -1 99/85 Jajmau,Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+519,M/S Gazal Tanning Ind. 104 /90 1a Wazid Pur Jajmau,Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+510,M/S Rahmat Sons Leather Ft. Road,Tannery,Kanpur,24,16.8,Common Channel of U.P. Jal Nigam/ over land,Ganga
+513,"M/S Raja Tannery , Wajidpur , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+491,"M/S Park Leather(O.N.Ajj Tanners) 58/47 ,Shitla Bazar , Jajmau",Tannery,Kanpur,25,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+490,"M/S Paramount Tannery Ind. , 19 Laltupurwa , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+475,"M/S Nisar Sons(Lari Tannery) , 166 , Gajjupurwa , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+476,"M/S Nisat Tanners , 185/168 , Jajmau",Tannery,Kanpur,25,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+481,"M/S Noor Tanners , 5 Block B , 150 Ft. Road , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+473,"M/S Nida Tanners , 189/172 , Jajmau Road , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+470,M/S New Modern India Tannery 395 /366 Jajmau,Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+488,M/S Pahalwan Tannery Unit -1 Gajjupurwa Jajmau,Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+456,"M/S Nagauri Tanning Ind. Wajidpur , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+459,"M/S Nausad Leather Finisers , 30 A , Idgah Road , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+431,"M/S Mash International , 83/69 , Hidustan Compound , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+448,"M/S Mustafij Ahmad Ki Tannery , 964 K , Wajidpur , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+438,"M/S Minar Ind. , 401 , Sanjay Nagar , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+424,"M/S M.I.Saddel Work , 24 C , Wajidpur , Jajmau",Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+464,M/S New Era Tanning Centre 105 /100 Gajju Purwa Jajmau,Tannery,Kanpur,24,16.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+462,"M/S Naz Tanners , 150 Ft. Road , Jajmau",Tannery,Kanpur,20,16,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+296,Rana Sugar Ltd. Unit Karimganj Shahbad Distt.-Rampur State-Uttar Pradesh,Sugar,Moradabad,2500,15,,Ramganga
+75,"M/S Industrial Enterprises, C-14, Panki Site-1, Kanpur.","Dying, Textile & Bleach",Kanpur,30,15,,Ganga
+622,"M/S Lucky Tannery , 88/75 B , Dargha Road , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+406,"M/S Farhan Tanners , 172/156 , Bhuriyaghat , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+377,"M/S Chaudhari Leather Finisers , Opp. Sultan, Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+360,"M/S Arshi Enterprises(Najulla Tannery) , 175/158 B-2 , Bhuriyaghat , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+722,"M/S Zeba Tanners , 180/3 , Laltupurwa , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+666,"M/S Shivli Tannery , 377d-A- Iqbal Street , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+714,"M/S Welcome Tannery(Arman Tanner) , Shitala Bazar , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+701,"M/S Top Tanners ,406/377-A, Asarfabad , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+418,"M/S G.S. Tanners , 38 C , 150 Ft. Road , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+409,"M/S Farjana Tannery , Asarfabad , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+545,"M/S Hamraj Tanners , 175/158 , Bhuriyaghat , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+380,"M/S Commercial Tanners , 94/80 , Dargh Sarif Road , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+577,"M/S Ishrat Finisers , 505 , 173/166 , Laltupurwa , Jajmau",Tannery,Kanpur,20,14.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+427,"M/S Madina Tanning Ind. Idgha Road , Jajmau",Tannery,Kanpur,20,14,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+426,M/S Maqdom Tanning Ind. 103 /89 Jajmau,Tannery,Kanpur,20,14,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+518,"M/S G.S. Tanners , 38 C , 150 Ft. Road , Jajmau",Tannery,Kanpur,20,14,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+107,"M/s Quality Zipper, Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,12,14,UPSIDC Drain,Ganga
+73,"M/S Kanpur Texcel (P) Ltd., 19, Government Industry Estate, Kalpi Road, Kanpur Nagar","Dying, Textile & Bleach",Kanpur,10,13,U.P.S.I.D.C. Drain,Ganga
+216,"Bahl Paper Mills Ltd., 5 KM stone, Aliganj Road, Kashipur",Pulp & Paper,Haldwani,20,13,,Ramganga
+5,"M/s Synthetic Silica Prod., D-7, 8, Site-1, Panki, Kanpur",Chemical,Kanpur,10,12,UPSIDC Drain,Ganga
+180,"M/s Hindustan Laboratories,UPSIDC,Naini,Allahabad",Others (Liquid bromine),Allahabad,20,12,UPSIDC drain,Ganga
+554,"M/S Hina Interprises , Ram Rai Sarai , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+526,M/S Golden Enterprises 175/158 4 Cd Bhudhia Ghat Jajmau,Tannery,Kanpur,16,11.7,Common Conveyance,Ganga
+572,"M/S Iqbal Tanners , 16 C-1 , 92/97 , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+405,"M/S Falak Enterprises , 12/9 , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+707,"M/S Upasna Tannery , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+724,M/S Zinat Tanners 128 /88 Ramraisarai Jajmau,Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+695,M/S Tajjamul Ki Tannery 173 /157 C Bhdhia Ghat Jajmau,Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+653,M/S Sarfraj Tanners 382 /353 Bagalighat Jajmau,Tannery,Kanpur,16,11.7,Common Conveyance Nigam/ over land,Ganga
+628,"M/S Rustam Traders , Laltupurwa , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+630,"M/S S.K.Kamal Tannery, Near Park Leather, Shitla Bazar, Jajmau",Tannery,Kanpur,17,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+358,"M/S Anwar Ki Tannery , 175/158 , 4-C , Bhuriyaghat , Jajmau",Tannery,Kanpur,16,11.7,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+474,"M/S Nisa Traders , 20/17 , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+497,"M/S Phalwan Tannery(Unit-3) , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+496,"M/S Phalwan Tannery(Unit-2) , Gajjupurwa , Jajmau",Tannery,Kanpur,16,11.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+451,"M/S N.R. Tanners , Bhuriyaghat , Jajmau",Tannery,Kanpur,16,11.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+466,"M/S New Leather Line , 88/74 , 63 K 12 , Hidustan Compound , Jajmau",Tannery,Kanpur,16,11.2,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+80,"M/s Basotia Ind., C-16,17, Site-4, Panki, Kanpur","Dying, Textile & Bleach",Kanpur,10,11,U.P.S.D.C. Drain,Ganga
+111,"M/s Shudarshan Dying, Site-3, Panki, Kanpur","Dying, Textile & Bleach",Kanpur,10,11,UPSIDC Drain,Ganga
+71,"M/s A.R. polymers (P.) Ltd.,UPSIDC,Malwan,Fatehpur","Dying, Textile & Bleach",Allahabad,12,10.4,Drain,Ganga
+85,"M/s Elgin Mill Co. Ltd. Unit-2 , Kanpur","Dying, Textile & Bleach",Kanpur,20,10,KNN Drain,Ganga
+84,"M/s Elgin Mill Co. Ltd. Unit-1 , Kanpur","Dying, Textile & Bleach",Kanpur,20,10,KNN Drain,Ganga
+186,"M/s Indian Telephone Industries,UPSIDC,",Others (Telephone sets),Allahabad,12,10,UPSIDC drain,Ganga
+509,"M/S Rahman Export P. Ltd., Wajidpur, Jajmau",Tannery,Kanpur,14.28,10,,Ganga
+148,"M/s J.P. Sikandrabad Cement Grinding Unit, 19 & 20, Ind. Area, Sik. Distt. Bulandshahr",Other (Cement),Bhulandshahar,320,10,,Kali-East
+763,"M/S Omega International G-11 to 14 Site- II, Unnao",Tannery,Unnao,12,9,Loni drain,Ganga
+617,"M/S Leberty Tanners, 173/157 Burhiaghat , Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+396,"M/S Everest Tanning Ind. , 97 A , Wajidpur , Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+606,"M/S Khatun Tanners(Rasid Tanners) , Hidustan Compound , Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+528,"M/S Golden Enterprises(Mustak Ahmad Ki Tannery) , Haddi Mill , Jajmau",Tannery,Kanpur,13,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+561,M/S India Interprises(Greater Interprises),Tannery,Kanpur,12,8.9,Common Channel of U.P. Jal Nigam/ over land,Ganga
+673,"M/S Standard Tannery(Khalwa Tannery)190/173, Dargh Sarif Road, Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+710,"M/S Vertex Leather 13,88/74 Hindustan Compound Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+369,"M/S Bablu Enterprises, 90/76, Eidgah Road ,Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+357,"M/S Amin Tannery , 173/157 , Bhuriyaghat , Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+651,"M/S Samson Export , 88/74(7) , Hidustan Compound , Jajmau",Tannery,Kanpur,12,8.9,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+227,"M/s Mahadev Pulp Prod., Dada Nagar",Pulp & Paper,Kanpur,13,8.5,,Ganga
+112,"M/s Stitch wire, Panki , Kanpur","Dying, Textile & Bleach",Kanpur,7,7.5,,Ganga
+113,"M/s Super Dying & Bleaching, Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,7,7.5,UPSIDC Drain,Ganga
+684,"M/S Super House Leather Ltd (Unit-1),",Tannery,Kanpur,9,6.5,Common Channel of U.P. Jal Nigam/ over land,Ganga
+26,"M/S Agjonoble India Ltd.(Ici), Panki Industrial Area, Kanpur.",Chemical,Kanpur,1.5,6.5,UPSIDC Drain,Ganga
+685,"M/S Super House Leather Ltd (Unit-2),",Tannery,Kanpur,9,6.5,Common Channel of U.P. Jal Nigam/ over land,Ganga
+365,"M/S Aslam Tannery , 42 K , Bhuriyaghat , Jajmau",Tannery,Kanpur,8,6.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+367,"M/S Awadh Tannery , Bhalla State , Jajmau",Tannery,Kanpur,8,6.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+593,"M/S K.C.Tain, 101/87 , Vajidpur Jajmau",Tannery,Kanpur,8,6.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+527,"M/S Golden Tannery , Makku Said Ka Bhatta , Jajmau",Tannery,Kanpur,9,6.1,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+119,"M/S Chawla Textiles, 92 A, Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,5,6,UPSIDC Drain,Ganga
+121,"M/s A.K. Bleaching and Dyingh, G 50, Stie-1, Psnki,","Dying, Textile & Bleach",Kanpur,5,06,UPSIDC Drain,Ganga
+120,"M/s Radha Interprises, H 42, 43, Stie-1 Psnki, Kanpur","Dying, Textile & Bleach",Kanpur,5,06,UPSIDC Drain,Ganga
+100,"M/s Mahalaxmi Textile Industires, 155 B , Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,5,6,UPSIDC Drain,Ganga
+160,"M/s Slaughter House, Samabad, Farrukhabad",Other (Slaughter House),Kanpur,5,5.5,Drain,Ganga
+529,"M/S Goldstar Leather Board , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+421,"M/S Globe Ind. , 37 A(B) , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+422,"M/S Globe Ind. Corporation , 37 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+391,"M/S Emco Ind. , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+363,"M/S Asia Leather Finisers , 150 Ft. Road , Jajmau",Tannery,Kanpur,7,5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+76,"M/S India Dying Works, F-8 Site 5, Panki, Kanpur","Dying, Textile & Bleach",Kanpur,4,5,UPSIDC Drain,Ganga
+65,"Tassat Dyeing, Bhagalpur","Dying, Textile & Bleach",Bihar,10,5,,Ganga
+117,"M/s V.N.Sons(Standard Niwar) Panki, Kanpur","Dying, Textile & Bleach",Kanpur,5.4,5,UPSIDC Drain,Ganga
+64,"JJ Exporters, Bhagalpur","Dying, Textile & Bleach",Bihar,10,5,,Ganga
+99,"M/s M.K.Dying, , Site-3, Panki, kanpur","Dying, Textile & Bleach",Kanpur,4,4.5,UPSIDC Drain,Ganga
+103,"M/s New Anupam Dying, Saresh Bagh,Kanpur","Dying, Textile & Bleach",Kanpur,10,4.5,KNN Drain,Ganga
+522,"M/S Globe Ind. Corporation , 37 A , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,4.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+521,"M/S Globe Ind. , 37 A(B) , 150 Ft. Road , Jajmau",Tannery,Kanpur,6.4,4.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+159,"M/s Slaughter House, Bakermandi, Kanpur",Other (Slaughter House),Kanpur,4,4.5,Drain,Ganga
+135,"M/S Dugh Utpadak Sahkari Sangh, Mirzapur","Food, Dairy & Beverage (Dairy)",Sonbhadra,20,4,o,Ganga
+126,"M/s Dugh Utpadak Sahkari Sangh,Mirzapur","Food, Dairy & Beverage (Dairy)",Allahabad,20,4,,Ganga
+149,"M/s Kanodia Cement Ltd., D-19, Gopalpur, Ind. Area, Sik. Distt. Bulandshahr",Other (Cement),Bhulandshahar,5.142,3.6,,Kali -East
+118,"M/s Sarvodaya Bleaching Works, G-96, Site-3, Panki,","Dying, Textile & Bleach",Kanpur,3,3.5,UPSIDC Drain,Ganga
+98,"M/s Kartar Taxtiles, Site 5, Panki, kanpur","Dying, Textile & Bleach",Kanpur,3,3.5,UPSIDC Drain,Ganga
+154,"M/s Paint & Industries Co., Uptron Estate, Panki, Kanpur",Other (Paint),Kanpur,3,3.5,UPSIDC Drain,Ganga
+157,"M/s Slaughter House, Fazalganj",Other (Slaughter House),Kanpur,3,3.5,Drain,Ganga
+156,"M/s Slaughter House, Bakarganj, Babupurwa",Other (Slaughter House),Kanpur,3,3.5,Nagar Nigam Drain,Ganga
+546,"M/S Hanif Leather, 331/306 Bhalla Estate Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+533,M/S Gaush Leather Finishers Bhalla Estate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+525,M/S Gn Leather 169 / 162 Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+581,M/S J.A. International Purana Nam Js Traders Bangali Ghat Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+605,M/S Khan Leather Finishers Makku Sahid Ka Bhatta Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+404,M/S Fak Leather Finishers Rasulabad Lucknow Road Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+608,"M/S Khursheed Tennery, Moti Nagar, Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+412,"M/S Fida Husain, Makku Sahid Ka Bhatta Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+410,"M/S Fatima Leather Craft , 90 A/76 B ,",Tannery,Kanpur,4,3.3,Common Channel of U.P. Jal Nigam/ over land,Ganga
+414,M/S Firdos Tannnery Dargah Sarif Road Jajmau Kanpur,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+618,M/S Leberty Tanners India Dargah Sarif Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+353,"M/S Alvi Leathers, Bhalla Estate, Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+607,M/S Khursheed Anwar Ki Tennery 12/9 Banwari Ka Bagicha Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+652,M/S Sanni Leather 330 /306 Bhalla Estate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+650,"M/S Samser Ki Tannery , Shital Bazar , Jajmau",Tannery,Kanpur,5,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+661,M/S Shakib Leather Traders 157b Gajju Purwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+324,M/S A.S. Leather Finishers 369 B Seetala Bazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+338,M/S Aizaz Tanners 406 /377 Asarfabad Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+671,M/S Soiab Leather Bhalla Estate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance,Ganga
+634,M/S Saba Tennery D.T.S. Road Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+638,"M/S Sofia International , 87 A Wajidpur",Tannery,Kanpur,5,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+356,M/S Amin Enterprises 71 /60 A Seetalabazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+637,"M/S Safi Split Work , 104/90 B, Wajidpur, Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+641,M/S Sahbuddin (Jishan Trading Co.) Seetalabazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+645,M/S Sallan Enterprises 332 / 308 Bhalla Estate Jamau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+614,"M/S Leather Life, Sheetla Bazar, Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+625,M/S Roshan And Comp. Bhalla Eastate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+620,"M/S Liberty Leather India , 189/172 Dargh Sarif Road , Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+619,M/S Leja Leather 330 /306 Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+402,M/S Fahim Lari Ki Tennery 56/55 Gajjupurwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+384,M/S Danish Leather 111b Industries Chhabeelepurwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+354,M/S Aman Enterprises Taj Traders Seetalabazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Nigam/ over land,Ganga
+362,M/S Ashu Charm Udyog 96/82 Jajamau Raod Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+341,M/S Aklakh Tanners 104 /99 Gajjupurwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+328,"M/S A.P.F.Tanners(Sabnam Tannery) 59/40 , Shitla Bazar , Jajmau",Tannery,Kanpur,24,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+713,M/S Welcome Chamical Ind. Chabeelepurawa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+715,"M/S Yaqub Tanners , Chabilepurwa , Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+676,"M/S Subra Enterprises , 332/308 A , Bhalla State , Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+323,M/S A Star Tanners Manohar Ngr. Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+693,M/S Taiyaba International 1 D 14 A-1 Gajupurwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+680,M/S Su0.0 Enterprises Bhalla Estate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+689,M/S Super Trade 12/9 Banwarilal Ka Bagicha Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+692,"M/S Taha Tanners 15 A ,150 Feet Road Jajmau Kanpur",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+609,M/S Khwaja Finishers Jajamau Road Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+656,M/S Saud Tanners 12/9 Gajju Purwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+591,M/S Johara Tennary 167 /60 Gajju Purwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+585,M/S Jameel Ahamad 12/9 Banawarilal Ka Bagicha Gajjupurwa,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+575,"M/S Irshad Ki Tannery , 391/362 Seetala Bazar Jajmau",Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+574,M/S Irfan Tennary Jajmau Road Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+578,M/S Islam Leather Finishers 34/141 Gajju Purwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+604,M/S Khalid Tannery Asarfabad Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+597,M/S Kamal Enterprises Bhalla Estate Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+590,M/S Jn International 391/362 Seetala Bazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+570,M/S Iqbal Ahamad Ki Tennary 12/9 Banawarilal Ka Bagichaa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+587,M/S Jai Bharat Enterprises Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+557,M/S Hs Leather 34/142 Gajju Purwa Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+569,M/S Iqbal Ahamad 71/60 A Seetala Bazar Jajmau,Tannery,Kanpur,4,3.3,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+79,"M/s Avon Dying, Dada Nagar","Dying, Textile & Bleach",Kanpur,2.5,3,U.P.S.D.C. Drain,Ganga
+399,"M/S Excel Exim, 150 Ft. Road, Jajmau",Tannery,Kanpur,,,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+441,"M/S Moh. Rizwan Ki Tannery, 169 Gajju Purwa Jajmau",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+442,M/S Moh. Vasim Leather Bhalla Estate Jajamau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+429,M/S Mak International Jajmau Road Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+435,M/S Meraz Leather Bhalla Estate Jajmau,Tannery,Kanpur,5,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+489,M/S Paradise Leather Finfishers Chabeelepurwa Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+515,M/S Rajiv Leather Imbosing 47/46 Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+512,M/S Raja Enterprises 12/9 Banawari Lal Ka Bagicha Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+502,M/S Prince Leather Bhalla Estate Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+460,"M/S Navi Leather Finisher , 150 Ft. Road , Jajmau",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+480,"M/S Noor Leather Finishers, Gajjupurwa, Jajmau",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+478,M/S Nizam Tanners 46/45 Gajju Purwa Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+468,M/S New Light Tannery Pvt. Ltd. 150 Feet Road Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+493,M/S Pasa Tanners 815 B - 2 Asarfabad Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+536,M/S Gulfam Navi Bhai Ki Tennery Dts Road Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+463,M/S Naz Traders 150 Feet Road Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+443,M/S Moin Tanners Bangali Ghat Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+449,"M/S Mustaq Ahmad Ki Tannery , Makku Said Ka Bhatta , Jajmau",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+447,"M/S Mugiz Tanners, Bhalla Estate, Jajmau Kanpur",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+425,"M/S M.M. Leather Finisers(Anna Tannery) 109/90 (E) Wajidpur , Jajmau",Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+511,M/S Raish Tannery 88/74c Dargah Road Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+101,"M/s Mahaveer Textile, 444 A, Site-1, Panki","Dying, Textile & Bleach",Kanpur,4,2.8,,Ganga
+434,M/S Meraz Leather 76 /65 Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+423,M/S M.A Leather 159/152 Lattu Purwa Jajmau,Tannery,Kanpur,4,2.8,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+106,"M/s Prakash Textile, Panki, Kanpur","Dying, Textile & Bleach",Kanpur,2,2.5,UPSIDC Drain,Ganga
+27,"M/s Bee Chem Ind., Panki, Kanpur",Chemical,Kanpur,15,2.5,U.P.S.D.C. Drain,Ganga
+86,"M/s Galaxy Export, Sutar Ganj , Kanpur","Dying, Textile & Bleach",Kanpur,2,2.5,KNN Drain,Ganga
+81,"M/s Basudeo Printers, 18B, Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,4,2.5,U.P.S.D.C. Drain,Ganga
+588,"M/S Jaz Fashion, Wajidpur, Jajmau",Tannery,Kanpur,3.57,2.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+109,"M/s Sakti Dying & Bleaching, Dada Nagar, Kanpur","Dying, Textile & Bleach",Kanpur,2,2.5,UPSIDC Drain,Ganga
+82,"M/s Bharat Dyeing, Sujatganj, Kanpur","Dying, Textile & Bleach",Kanpur,2,2.5,KNN Drain,Ganga
+195,"M/s Sagar Paper Mills Pvt Ltd ,5th KM. Manglore-Jhabrera Road, Vill-Latherdeva hoon,Distt. Haridwar",Pulp & Paper,Dehradun,3.4,2.38,,Ganga
+90,"M/s India Prints, Khanpur, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+93,"M/s R.R.Prints House, Khanpur, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+92,"M/S R.J.Printers (S.S.Printers), Anguribag, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+95,"M/s Tandon Brothers, Anguribagh, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+87,"M/s Ganjiwala Pvt.Ltd.,Pokharpur , Kanpur","Dying, Textile & Bleach",Kanpur,2,2,KNN Drain,Ganga
+89,"M/s J.K.Cotton Spening & Weaving Mills Ltd., Kalpi Road, Kanpur","Dying, Textile & Bleach",Kanpur,24,2,,Ganga
+94,"M/s Shethu Sad. Anguribagh, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+88,"M/s Harsh Enterprises, Khanpur, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+91,"M/s Khushwaha Printers, Narkasha, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+77,"M/s America Dying & Printers, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribagh Drain,Ganga
+97,"M/s Kalpana Dying, Ambedkar Nagar, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribag Drain,Ganga
+78,"M/s Ashtha Enterprises, Khanpur, Farrukhabad","Dying, Textile & Bleach",Kanpur,1.5,2,Anguribagh Drain,Ganga
+349,"M/S Allies Leather Export , Tarbagia , Jajmau",Tannery,Kanpur,3,2,,Ganga
+228,"M/s Hari Om Ind. Ltd., 841,, Bhauti, Pratappur, Kanpur",Pulp & Paper,Kanpur,1060,1 003,,Ganga
+183,"M/S Roto Mark System Pvt.Ltd., 123/355, Fajalganj, Kanpur",Others (Printed),Kanpur,1,0.9,KNN NALA,Ganga
+444,"M/S Momin Leather Finishers, Dargah Road, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+430,"M/S Mariyum Leather Finishers, 60 A, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+479,"M/S Nijamuddin, Bangali Ghat, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+477,M/S Nisha Leather Finishers Job Work Bangali Ghat Jajmau,Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+499,"M/S P.K. Dyes, Gajjupurwa, Jajmau",Tannery,Kanpur,0.71,0.5,,Ganga
+492,"M/S Parvej Split Job Work,Dts Road, Jajmau",Tannery,Kanpur,0.71,0.5,,Ganga
+458,"M/S Nurul Islam, Bhalla Estate, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+445,"M/S Momin Leather Finishers, Bangali Ghat, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+560,"M/S Imtiyaz Leather, Manohar Nagar, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+576,"M/S I.S. Leather, Dts Road, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
+594,"M/S Kabir Shavers, 150 Ft. Road, Jajmau",Tannery,Kanpur,0.71,0.5,Common Conveyance Channel of U.P. Jal Nigam/ over land,Ganga
